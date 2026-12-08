@@ -1,0 +1,177 @@
+{
+  "scope": "Header inspection only, authored bytes never executed; not a loader or RVA mapping oracle",
+  "at": "2026-12-08T02:47:38.332870+00:00",
+  "commands": [
+    "/usr/bin/objdump --private-headers --section-headers authored.bin"
+  ],
+  "reports": [
+    {
+      "case": 1,
+      "family": "matched",
+      "returncode": 0,
+      "stdout_bytes": 2259,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 2,
+      "family": "matched",
+      "returncode": 0,
+      "stdout_bytes": 2259,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 3,
+      "family": "matched",
+      "returncode": 0,
+      "stdout_bytes": 2259,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 4,
+      "family": "zero-tail",
+      "returncode": 0,
+      "stdout_bytes": 2259,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 5,
+      "family": "zero-tail",
+      "returncode": 0,
+      "stdout_bytes": 2259,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 6,
+      "family": "zero-tail",
+      "returncode": 0,
+      "stdout_bytes": 2259,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 7,
+      "family": "raw-padding",
+      "returncode": 0,
+      "stdout_bytes": 2259,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 8,
+      "family": "raw-padding",
+      "returncode": 0,
+      "stdout_bytes": 2259,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 9,
+      "family": "raw-padding",
+      "returncode": 0,
+      "stdout_bytes": 2259,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 10,
+      "family": "adjacent",
+      "returncode": 0,
+      "stdout_bytes": 2308,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 11,
+      "family": "adjacent",
+      "returncode": 0,
+      "stdout_bytes": 2308,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 12,
+      "family": "adjacent",
+      "returncode": 0,
+      "stdout_bytes": 2308,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 13,
+      "family": "virtual-overlap",
+      "returncode": 0,
+      "stdout_bytes": 2308,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 14,
+      "family": "virtual-overlap",
+      "returncode": 0,
+      "stdout_bytes": 2308,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 15,
+      "family": "virtual-overlap",
+      "returncode": 0,
+      "stdout_bytes": 2308,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 16,
+      "family": "truncated-file",
+      "returncode": 0,
+      "stdout_bytes": 2259,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 17,
+      "family": "truncated-file",
+      "returncode": 0,
+      "stdout_bytes": 2259,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 18,
+      "family": "truncated-file",
+      "returncode": 0,
+      "stdout_bytes": 2259,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 19,
+      "family": "shared-raw",
+      "returncode": 0,
+      "stdout_bytes": 2308,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 20,
+      "family": "shared-raw",
+      "returncode": 0,
+      "stdout_bytes": 2308,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 21,
+      "family": "shared-raw",
+      "returncode": 0,
+      "stdout_bytes": 2308,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 22,
+      "family": "virtual-hole",
+      "returncode": 0,
+      "stdout_bytes": 2308,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 23,
+      "family": "virtual-hole",
+      "returncode": 0,
+      "stdout_bytes": 2308,
+      "stderr_bytes": 0
+    },
+    {
+      "case": 24,
+      "family": "virtual-hole",
+      "returncode": 0,
+      "stdout_bytes": 2308,
+      "stderr_bytes": 0
+    }
+  ]
+}

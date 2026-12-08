@@ -1,0 +1,31 @@
+{
+  "json_exports": [
+    {
+      "file": "address-loom-10-15-saved.json",
+      "bytes": 33243,
+      "sha256": "b208b30d29d118074fec3a687b7b18f880644f15963a644dbe0b283673011c14",
+      "all_fixture_and_saved_receipt_fields": true,
+      "all_browser_receipt_fields": true,
+      "byte_origins": 8
+    },
+    {
+      "file": "address-loom-10-1-browser.json",
+      "bytes": 32671,
+      "sha256": "01a9cc667e20e240eda0b7534da284b5a21ef361232190127a9ed518edcf80b1",
+      "all_fixture_and_saved_receipt_fields": true,
+      "all_browser_receipt_fields": true,
+      "byte_origins": 4
+    }
+  ],
+  "filtered_csv": {
+    "rows": 60,
+    "columns": 12,
+    "all_cells_and_order": true
+  },
+  "byte_csv": {
+    "rows": 8,
+    "columns": 5,
+    "all_cells_and_order": true
+  },
+  "scope": "Actual local browser downloads; byte oracle independent of app interval partitioner. Hosted export remains a separate gate."
+}

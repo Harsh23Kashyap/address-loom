@@ -1,0 +1,60 @@
+[
+  {
+    "case": "1",
+    "heading": "0x1000 / 1 bytes",
+    "origins": [
+      "1 file-backed"
+    ]
+  },
+  {
+    "case": "4",
+    "heading": "0x1200 / 2 bytes",
+    "origins": [
+      "2 zero-fill"
+    ]
+  },
+  {
+    "case": "7",
+    "heading": "0x117F / 2 bytes",
+    "origins": [
+      "1 file-backed",
+      "1 unmapped"
+    ]
+  },
+  {
+    "case": "10",
+    "heading": "0x1FFE / 4 bytes",
+    "origins": [
+      "2 zero-fill",
+      "2 file-backed"
+    ]
+  },
+  {
+    "case": "13",
+    "heading": "0x2000 / 1 bytes",
+    "origins": [
+      "1 ambiguous"
+    ]
+  },
+  {
+    "case": "16",
+    "heading": "0x118A / 1 bytes",
+    "origins": [
+      "1 truncated file"
+    ]
+  },
+  {
+    "case": "19",
+    "heading": "0x2000 / 1 bytes",
+    "origins": [
+      "1 file-backed"
+    ]
+  },
+  {
+    "case": "22",
+    "heading": "0x1800 / 8 bytes",
+    "origins": [
+      "8 unmapped"
+    ]
+  }
+]

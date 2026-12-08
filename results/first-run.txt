@@ -1,0 +1,21 @@
+{
+  "requests": 900,
+  "resolved": 279,
+  "mixed": 225,
+  "segments": 1125,
+  "shortcut": {
+    "file_claims": 234,
+    "false_claims": 60,
+    "correct_claims": 174,
+    "abstentions": 666,
+    "abstains_resolved": 63
+  },
+  "whole": {
+    "file_claims": 174,
+    "false_claims": 0,
+    "correct_claims": 174,
+    "abstentions": 726,
+    "abstains_resolved": 105
+  }
+}
+SHA256 304e3859f271e3a56b8e23bd763f6d4eb49069553ad6949048b7a22b976bdeab

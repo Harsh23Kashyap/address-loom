@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-08T02:56:08.514211+00:00",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "research/check_study.py"
+      ],
+      "elapsed_seconds": 0.04511866700340761,
+      "returncode": 0,
+      "stdout": "{\n  \"requests\": 900,\n  \"byte_origin_checks\": 9675,\n  \"parsed_fixtures\": 24\n}\n",
+      "stderr": "",
+      "scope": "Timed validation or same-environment replay, not first-run performance"
+    },
+    {
+      "command": [
+        "python3",
+        "research/check_controls.py"
+      ],
+      "elapsed_seconds": 0.13473974999942584,
+      "returncode": 0,
+      "stdout": "{\n  \"known_answers\": 8,\n  \"invariances\": {\n    \"reverse\": 900,\n    \"raw\": 900,\n    \"virtual\": 900\n  },\n  \"shortcut_section_order_changes\": 15,\n  \"rejected_corruptions\": [\n    \"origin\",\n    \"offset\",\n    \"claim\",\n    \"summary\",\n    \"duplicate\",\n    \"length\"\n  ],\n  \"invalid_headers_rejected\": 3,\n  \"reordered_requests\": 900,\n  \"byte_identical_replay\": true,\n  \"result_sha256\": \"304e3859f271e3a56b8e23bd763f6d4eb49069553ad6949048b7a22b976bdeab\"\n}\n",
+      "stderr": "",
+      "scope": "Timed validation or same-environment replay, not first-run performance"
+    },
+    {
+      "command": [
+        "python3",
+        "research/run_study.py",
+        "results/replay.json"
+      ],
+      "elapsed_seconds": 0.03416733400081284,
+      "returncode": 0,
+      "stdout": "{\n  \"requests\": 900,\n  \"resolved\": 279,\n  \"mixed\": 225,\n  \"segments\": 1125,\n  \"shortcut\": {\n    \"file_claims\": 234,\n    \"false_claims\": 60,\n    \"correct_claims\": 174,\n    \"abstentions\": 666,\n    \"abstains_resolved\": 63\n  },\n  \"whole\": {\n    \"file_claims\": 174,\n    \"false_claims\": 0,\n    \"correct_claims\": 174,\n    \"abstentions\": 726,\n    \"abstains_resolved\": 105\n  }\n}\nSHA256 304e3859f271e3a56b8e23bd763f6d4eb49069553ad6949048b7a22b976bdeab\n",
+      "stderr": "",
+      "scope": "Timed validation or same-environment replay, not first-run performance"
+    }
+  ]
+}

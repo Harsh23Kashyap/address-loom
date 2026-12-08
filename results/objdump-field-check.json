@@ -1,0 +1,389 @@
+{
+  "scope": "Section names and ImageBase+RVA only; Size semantics deliberately not asserted; not loader acceptance or mapping correctness",
+  "fixtures": [
+    {
+      "case": 1,
+      "section_count": 1,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "section_count": 1,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "section_count": 1,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "section_count": 1,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 768,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 5,
+      "section_count": 1,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 768,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 6,
+      "section_count": 1,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 768,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "section_count": 1,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 384,
+          "declared_virtual_size": 384,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 8,
+      "section_count": 1,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 384,
+          "declared_virtual_size": 384,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 9,
+      "section_count": 1,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 384,
+          "declared_virtual_size": 384,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 10,
+      "section_count": 2,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 4096,
+          "declared_raw_size": 512
+        },
+        {
+          "name": ".beta",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 11,
+      "section_count": 2,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 4096,
+          "declared_raw_size": 512
+        },
+        {
+          "name": ".beta",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 12,
+      "section_count": 2,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 4096,
+          "declared_raw_size": 512
+        },
+        {
+          "name": ".beta",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 13,
+      "section_count": 2,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 4608,
+          "declared_raw_size": 512
+        },
+        {
+          "name": ".beta",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 14,
+      "section_count": 2,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 4608,
+          "declared_raw_size": 512
+        },
+        {
+          "name": ".beta",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 15,
+      "section_count": 2,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 4608,
+          "declared_raw_size": 512
+        },
+        {
+          "name": ".beta",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 16,
+      "section_count": 1,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 17,
+      "section_count": 1,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 18,
+      "section_count": 1,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 19,
+      "section_count": 2,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        },
+        {
+          "name": ".beta",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 20,
+      "section_count": 2,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        },
+        {
+          "name": ".beta",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 21,
+      "section_count": 2,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        },
+        {
+          "name": ".beta",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 22,
+      "section_count": 2,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        },
+        {
+          "name": ".beta",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 23,
+      "section_count": 2,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        },
+        {
+          "name": ".beta",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    },
+    {
+      "case": 24,
+      "section_count": 2,
+      "names_and_VMA_match": true,
+      "size_observations": [
+        {
+          "name": ".alpha",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        },
+        {
+          "name": ".beta",
+          "objdump_size": 512,
+          "declared_virtual_size": 512,
+          "declared_raw_size": 512
+        }
+      ]
+    }
+  ]
+}

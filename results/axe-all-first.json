@@ -1,0 +1,378 @@
+[
+  {
+    "size": "desktop",
+    "layout": {
+      "scroll": 1200,
+      "width": 1200
+    },
+    "view": "Map",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT",
+          "RGAAv4",
+          "RGAA-3.2.1"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<svg viewBox=\"0 0 760 190\" role=\"img\" aria-label=\"The requested virtual range is divided into provenance segments. Each file-backed segment points to a file offset; zero-fill and unresolved segments have no file source.\">",
+                    "target": [
+                      "svg[viewBox=\"0 0 760 190\"]"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<text x=\"12\" y=\"26\" fill=\"#402633\" font-size=\"16\">Requested RVA span: 0x11FF to 0x1207 (end excluded)</text>",
+            "target": [
+              "text[y=\"26\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<svg viewBox=\"0 0 760 190\" role=\"img\" aria-label=\"The requested virtual range is divided into provenance segments. Each file-backed segment points to a file offset; zero-fill and unresolved segments have no file source.\">",
+                    "target": [
+                      "svg[viewBox=\"0 0 760 190\"]"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<text x=\"12\" y=\"155\" fill=\"#402633\" font-size=\"16\">1 file byte + 7 zero-fill bytes</text>",
+            "target": [
+              "text[y=\"155\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<svg viewBox=\"0 0 760 190\" role=\"img\" aria-label=\"The requested virtual range is divided into provenance segments. Each file-backed segment points to a file offset; zero-fill and unresolved segments have no file source.\">",
+                    "target": [
+                      "svg[viewBox=\"0 0 760 190\"]"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<text x=\"12\" y=\"179\" fill=\"#6c5661\" font-size=\"14\">Exact origins and file offsets appear in the byte ledger below.</text>",
+            "target": [
+              "text[y=\"179\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          }
+        ]
+      }
+    ],
+    "passes": [
+      "aria-allowed-attr",
+      "aria-allowed-role",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "button-name",
+      "color-contrast",
+      "empty-heading",
+      "empty-table-header",
+      "form-field-multiple-labels",
+      "heading-order",
+      "label-title-only",
+      "label",
+      "landmark-banner-is-top-level",
+      "landmark-contentinfo-is-top-level",
+      "landmark-main-is-top-level",
+      "landmark-no-duplicate-banner",
+      "landmark-no-duplicate-contentinfo",
+      "landmark-no-duplicate-main",
+      "landmark-unique",
+      "link-in-text-block",
+      "link-name",
+      "nested-interactive",
+      "select-name",
+      "summary-name",
+      "svg-img-alt",
+      "tabindex",
+      "table-duplicate-name",
+      "td-headers-attr",
+      "th-has-data-cells"
+    ]
+  },
+  {
+    "size": "desktop",
+    "layout": {
+      "scroll": 1200,
+      "width": 1200
+    },
+    "view": "Requests",
+    "violations": [],
+    "incomplete": [],
+    "passes": [
+      "aria-allowed-attr",
+      "aria-allowed-role",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "empty-heading",
+      "empty-table-header",
+      "form-field-multiple-labels",
+      "heading-order",
+      "label-title-only",
+      "label",
+      "landmark-banner-is-top-level",
+      "landmark-contentinfo-is-top-level",
+      "landmark-main-is-top-level",
+      "landmark-no-duplicate-banner",
+      "landmark-no-duplicate-contentinfo",
+      "landmark-no-duplicate-main",
+      "landmark-unique",
+      "link-in-text-block",
+      "link-name",
+      "nested-interactive",
+      "select-name",
+      "tabindex",
+      "table-duplicate-name",
+      "td-headers-attr",
+      "th-has-data-cells"
+    ]
+  },
+  {
+    "size": "desktop",
+    "layout": {
+      "scroll": 1200,
+      "width": 1200
+    },
+    "view": "Evidence",
+    "violations": [],
+    "incomplete": [],
+    "passes": [
+      "aria-allowed-attr",
+      "aria-allowed-role",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "empty-heading",
+      "heading-order",
+      "landmark-banner-is-top-level",
+      "landmark-contentinfo-is-top-level",
+      "landmark-main-is-top-level",
+      "landmark-no-duplicate-banner",
+      "landmark-no-duplicate-contentinfo",
+      "landmark-no-duplicate-main",
+      "landmark-unique",
+      "link-in-text-block",
+      "link-name",
+      "nested-interactive",
+      "summary-name",
+      "tabindex"
+    ]
+  },
+  {
+    "size": "phone",
+    "layout": {
+      "scroll": 390,
+      "width": 390
+    },
+    "view": "Map",
+    "violations": [],
+    "incomplete": [],
+    "passes": [
+      "aria-allowed-attr",
+      "aria-allowed-role",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "button-name",
+      "color-contrast",
+      "empty-heading",
+      "form-field-multiple-labels",
+      "heading-order",
+      "label-title-only",
+      "label",
+      "landmark-banner-is-top-level",
+      "landmark-contentinfo-is-top-level",
+      "landmark-main-is-top-level",
+      "landmark-no-duplicate-banner",
+      "landmark-no-duplicate-contentinfo",
+      "landmark-no-duplicate-main",
+      "landmark-unique",
+      "link-name",
+      "nested-interactive",
+      "select-name",
+      "summary-name",
+      "tabindex",
+      "table-duplicate-name",
+      "td-headers-attr",
+      "th-has-data-cells"
+    ]
+  },
+  {
+    "size": "phone",
+    "layout": {
+      "scroll": 390,
+      "width": 390
+    },
+    "view": "Requests",
+    "violations": [],
+    "incomplete": [],
+    "passes": [
+      "aria-allowed-attr",
+      "aria-allowed-role",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "empty-heading",
+      "form-field-multiple-labels",
+      "heading-order",
+      "label-title-only",
+      "label",
+      "landmark-banner-is-top-level",
+      "landmark-contentinfo-is-top-level",
+      "landmark-main-is-top-level",
+      "landmark-no-duplicate-banner",
+      "landmark-no-duplicate-contentinfo",
+      "landmark-no-duplicate-main",
+      "landmark-unique",
+      "link-name",
+      "nested-interactive",
+      "select-name",
+      "tabindex",
+      "table-duplicate-name",
+      "td-headers-attr",
+      "th-has-data-cells"
+    ]
+  },
+  {
+    "size": "phone",
+    "layout": {
+      "scroll": 390,
+      "width": 390
+    },
+    "view": "Evidence",
+    "violations": [],
+    "incomplete": [],
+    "passes": [
+      "aria-allowed-attr",
+      "aria-allowed-role",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "empty-heading",
+      "heading-order",
+      "landmark-banner-is-top-level",
+      "landmark-contentinfo-is-top-level",
+      "landmark-main-is-top-level",
+      "landmark-no-duplicate-banner",
+      "landmark-no-duplicate-contentinfo",
+      "landmark-no-duplicate-main",
+      "landmark-unique",
+      "link-name",
+      "nested-interactive",
+      "summary-name",
+      "tabindex"
+    ]
+  }
+]

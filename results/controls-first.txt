@@ -1,0 +1,21 @@
+{
+  "known_answers": 8,
+  "invariances": {
+    "reverse": 900,
+    "raw": 900,
+    "virtual": 900
+  },
+  "shortcut_section_order_changes": 15,
+  "rejected_corruptions": [
+    "origin",
+    "offset",
+    "claim",
+    "summary",
+    "duplicate",
+    "length"
+  ],
+  "invalid_headers_rejected": 3,
+  "reordered_requests": 900,
+  "byte_identical_replay": true,
+  "result_sha256": "304e3859f271e3a56b8e23bd763f6d4eb49069553ad6949048b7a22b976bdeab"
+}
