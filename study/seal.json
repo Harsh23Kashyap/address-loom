@@ -1,0 +1,9 @@
+{
+  "sealed_at": "2026-12-08T02:44:41.983915+00:00",
+  "before_scoring": true,
+  "sha256": {
+    "study/inputs.json": "02de31f8963e2ea432165151b309c744e3eb09c11e2894e4a127e5d28fbd35e3",
+    "study/PROTOCOL.md": "f0901ac8bed7bb25c42db862e4d56d45fa524ca72cd68b895a26dfc385c6520c",
+    "research/generate_inputs.py": "b698793f952bccdc2f6cbf0409956dad16c0fe5b0e8d339dfd3faf6960133f82"
+  }
+}
