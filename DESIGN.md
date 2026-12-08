@@ -1,0 +1,11 @@
+# Address Loom
+
+An independent teaching diagnostic connected to reverse-engineering topics in COMPSCI 564, co-taught by Jeffrey Hamalainen and four colleagues. It does not present an instructor-authored paper or an official course tool.
+
+The interface is a loom joining two coordinate systems: file offsets and declared virtual addresses. A selected span is woven into file-backed, zero-filled or unresolved segments. Large figures communicate actual byte origins, with a compact comparison against the shortcut and whole-range control. The signature is an authored dual-axis SVG plus an accessible per-byte table, backed by actual saved bytes and browser calculations.
+
+Default example: case10, RVA4607, length8: one file byte followed by seven zero-fill bytes. The shortcut reads across into unrelated file bytes. The primary action opens this saved receipt. Map, Requests and Evidence are separate task views. Manual start accepts hex or decimal; length1–128; invalid input removes export, correction recovers. JSON export includes bytes, headers, all saved requests for the fixture, selected/manual receipt, source versions and hashes. Requests supports family/failure filters, search, paging and CSV. Evidence exposes the declared-span contract, raw-padding boundary, source attribution, independent checks and retained tool-comparator failures.
+
+Visual direction: muted burgundy ink on pink-grey paper, a warm dark-wine primary strip, pale rose surfaces and a graphite file-byte lane. Display Georgia for the coordinate labels only, body Trebuchet MS; no remote fonts or images. No identical raised cards, gradients, or generic hero slogans. Sidebar becomes a top task rail on phone; the two coordinate maps remain readable through stacked lanes and text receipts. Minimum44px controls, native labels, visible keyboard focus, no autoplay, reduced-motion support. Source/limitations adjacent to the result; no misleading live inference.
+
+Alternative considered: a full Ghidra extension would require an unavailable official assignment/codebase and create attribution ambiguity; a generic course landing page would not teach byte provenance. The bounded authored-fixture diagnostic is appropriate to the public course topic, with exact limits rather than claims of teaching efficacy. Routine design choices are authorized by the user.
